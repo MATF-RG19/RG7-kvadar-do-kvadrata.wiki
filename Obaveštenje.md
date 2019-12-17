@@ -1,0 +1,2 @@
+Projekat je urađen i pregledan prethodne godine([poeni](https://docs.google.com/spreadsheets/d/1Mr6ZqKSTrbf_Q6bYSFHtvjxMgx-GmdovJLv7QDBo-Ns/edit#gid=0)).
+Link: https://github.com/MATF-RG18/RG137-kvadar-do-kvadrata
